@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Creation Methods - WebDev 101</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <button id="menu-btn" class="md:hidden mr-3 text-gray-600 hover:text-gray-900 focus:outline-none"><i class="fas fa-bars text-xl"></i></button>
+                    <a href="../index.html" class="flex items-center space-x-2"><i class="fas fa-code text-2xl text-indigo-600"></i><span class="font-bold text-xl text-gray-800">WebDev 101</span></a>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="quizzes.html" class="text-gray-600 hover:text-indigo-600 transition font-medium"><i class="fas fa-question-circle mr-1"></i>Quizzes</a>
+                    <a href="games.html" class="text-gray-600 hover:text-indigo-600 transition font-medium"><i class="fas fa-gamepad mr-1"></i>Games</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="sidebar-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden md:hidden"></div>
+
+    <aside id="sidebar" class="fixed left-0 top-16 h-full w-64 bg-white shadow-lg z-40 transform -translate-x-full md:translate-x-0 transition-transform overflow-y-auto">
+        <div class="p-4">
+            <h3 class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Course Content</h3>
+            <nav class="space-y-1">
+                <a href="../index.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-home w-5 text-center"></i><span>Home</span></a>
+                <a href="internet-vs-web.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-globe w-5 text-center"></i><span>Internet vs Web</span></a>
+                <a href="web-architecture.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-sitemap w-5 text-center"></i><span>Web Architecture</span></a>
+                <a href="protocols-apis.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-exchange-alt w-5 text-center"></i><span>Protocols & APIs</span></a>
+                <a href="databases.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-database w-5 text-center"></i><span>Databases</span></a>
+                <a href="web-roles.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-users w-5 text-center"></i><span>Web Roles</span></a>
+                <a href="creation-methods.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-paint-brush w-5 text-center"></i><span>Creation Methods</span></a>
+                <a href="dev-environment.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-laptop-code w-5 text-center"></i><span>Dev Environment</span></a>
+            </nav>
+            <hr class="my-4">
+            <h3 class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Practice</h3>
+            <nav class="space-y-1">
+                <a href="quizzes.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-question-circle w-5 text-center"></i><span>Quizzes</span></a>
+                <a href="games.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-gamepad w-5 text-center"></i><span>Games</span></a>
+            </nav>
+        </div>
+    </aside>
+
+    <div class="md:ml-64 pt-16 min-h-screen">
+        <section class="py-12 px-4">
+            <div class="container mx-auto max-w-4xl">
+                <div class="flex items-center space-x-3 mb-2">
+                    <span class="text-sm text-indigo-600 font-semibold bg-indigo-50 px-3 py-1 rounded-full">Lesson 6</span>
+                </div>
+                <div class="flex items-center space-x-3 mb-6">
+                    <i class="fas fa-paint-brush text-3xl text-indigo-600"></i>
+                    <h1 class="text-3xl font-bold text-gray-800">Website Creation Methods</h1>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 md:p-8 space-y-6">
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-800 mb-3"><i class="fas fa-cubes text-indigo-600 mr-2"></i>CMS (Content Management System)</h2>
+                        <p class="text-gray-600 leading-relaxed mb-3">A CMS is a platform that lets you build and manage websites without writing code from scratch. You install themes and plugins to extend functionality, and a visual editor lets you add and edit content easily. CMS platforms are fast, flexible, and great for non-technical users.</p>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <p class="font-medium text-blue-800 mb-1">Popular CMS Examples:</p>
+                            <p class="text-blue-900 text-sm">WordPress (43% of all websites!), PrestaShop (e-commerce), Joomla, Drupal, Shopify</p>
+                        </div>
+                        <div class="mt-3 grid md:grid-cols-2 gap-3">
+                            <div class="border border-green-200 p-3 rounded-lg"><span class="text-green-700 font-medium">Pros:</span> <span class="text-sm text-gray-600">No coding needed, fast setup, huge plugin ecosystem, easy content management</span></div>
+                            <div class="border border-red-200 p-3 rounded-lg"><span class="text-red-700 font-medium">Cons:</span> <span class="text-sm text-gray-600">Limited customization, slower performance, security risks from plugins, less control</span></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-800 mb-3"><i class="fas fa-code text-indigo-600 mr-2"></i>Hard Coding (From Scratch)</h2>
+                        <p class="text-gray-600 leading-relaxed mb-3">Hard coding means writing a website's code from scratch using HTML, CSS, JavaScript, and other languages. This gives you <strong>absolute freedom</strong> to build exactly what you want — no limitations from themes or plugins. However, it requires more time, skill, and effort.</p>
+                        <div class="mt-3 grid md:grid-cols-2 gap-3">
+                            <div class="border border-green-200 p-3 rounded-lg"><span class="text-green-700 font-medium">Pros:</span> <span class="text-sm text-gray-600">Complete control, optimal performance, unique designs, better security, learn the craft</span></div>
+                            <div class="border border-red-200 p-3 rounded-lg"><span class="text-red-700 font-medium">Cons:</span> <span class="text-sm text-gray-600">Takes longer, requires coding skills, more maintenance, no built-in admin panel</span></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-50 border-l-4 border-indigo-600 p-4 rounded-r-lg">
+                        <h3 class="font-bold text-indigo-800 mb-2"><i class="fas fa-lightbulb mr-1"></i>Which One Should You Choose?</h3>
+                        <ul class="space-y-2 text-indigo-900">
+                            <li class="flex items-start"><i class="fas fa-arrow-right text-indigo-500 mt-1 mr-2 text-sm"></i><span><strong>Use a CMS</strong> if you need a website quickly, don't need custom features, and want to manage content without coding.</span></li>
+                            <li class="flex items-start"><i class="fas fa-arrow-right text-indigo-500 mt-1 mr-2 text-sm"></i><span><strong>Hard code</strong> if you want complete control, need custom functionality, or are learning web development.</span></li>
+                            <li class="flex items-start"><i class="fas fa-arrow-right text-indigo-500 mt-1 mr-2 text-sm"></i><span>Many professional developers use a combination — custom code for complex projects, CMS for simpler sites.</span></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-800 mb-3"><i class="fas fa-tools text-indigo-600 mr-2"></i>Modern Approach: Frameworks & Build Tools</h2>
+                        <p class="text-gray-600 leading-relaxed">Modern developers often use frameworks like React, Vue, or Next.js even for hand-coded sites. These frameworks provide structure, reusable components, and better performance. Combine them with build tools like Vite or Webpack for the best results.</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 bg-emerald-50 border border-emerald-500 rounded-xl p-6">
+                    <h3 class="font-bold text-emerald-800 text-lg mb-3"><i class="fas fa-check-circle mr-2"></i>Key Takeaways</h3>
+                    <ul class="space-y-2 text-emerald-900">
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-600 mt-1 mr-2"></i><span><strong>CMS</strong> (WordPress, etc.) lets you build websites without coding — fast but limited.</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-600 mt-1 mr-2"></i><span><strong>Hard coding</strong> gives you full control and customization but requires development skills.</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-600 mt-1 mr-2"></i><span>Choose based on your needs: speed vs. control, simplicity vs. flexibility.</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-600 mt-1 mr-2"></i><span>Learning to hard code first makes you a better developer, even if you use CMS later.</span></li>
+                    </ul>
+                </div>
+
+                <div class="mt-8 flex flex-wrap justify-between items-center gap-4">
+                    <a href="web-roles.html" class="px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition"><i class="fas fa-arrow-left mr-1"></i>Previous</a>
+                    <div class="flex gap-3">
+                        <a href="quizzes.html" class="px-5 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition"><i class="fas fa-question-circle mr-1"></i> Take the Quiz</a>
+                        <a href="dev-environment.html" class="px-4 py-2 bg-indigo-100 text-indigo-700 rounded-lg hover:bg-indigo-200 transition">Next: Dev Environment <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-gray-800 text-gray-300 py-6">
+            <div class="container mx-auto px-4 text-center">
+                <p class="text-sm text-gray-500">Built with HTML, Tailwind CSS & Font Awesome</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

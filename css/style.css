@@ -1,0 +1,49 @@
+.sidebar-link.active {
+    background-color: #eef2ff;
+    color: #4338ca;
+    border-right: 4px solid #4338ca;
+}
+.lesson-card {
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.lesson-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -8px rgba(0,0,0,0.15);
+}
+.animate-fade-in {
+    animation: fadeIn .5s ease;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.flashcard {
+    width: 100%;
+    min-height: 200px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+.flashcard-inner {
+    position: relative;
+    width: 100%;
+    min-height: 200px;
+    transition: transform .6s;
+    transform-style: preserve-3d;
+}
+.flashcard.flipped .flashcard-inner {
+    transform: rotateY(180deg);
+}
+.flashcard-front, .flashcard-back {
+    position: absolute;
+    width: 100%;
+    min-height: 200px;
+    backface-visibility: hidden;
+    border-radius: .75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+.flashcard-back {
+    transform: rotateY(180deg);
+}

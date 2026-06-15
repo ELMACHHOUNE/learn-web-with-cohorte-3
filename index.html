@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDev 101 - Learn Web Development</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <button id="menu-btn" class="md:hidden mr-3 text-gray-600 hover:text-gray-900 focus:outline-none" aria-label="Toggle menu">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <i class="fas fa-code text-2xl text-indigo-600"></i>
+                        <span class="font-bold text-xl text-gray-800">WebDev 101</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="pages/quizzes.html" class="text-gray-600 hover:text-indigo-600 transition font-medium"><i class="fas fa-question-circle mr-1"></i>Quizzes</a>
+                    <a href="pages/games.html" class="text-gray-600 hover:text-indigo-600 transition font-medium"><i class="fas fa-gamepad mr-1"></i>Games</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Overlay -->
+    <div id="sidebar-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden md:hidden"></div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="fixed left-0 top-16 h-full w-64 bg-white shadow-lg z-40 transform -translate-x-full md:translate-x-0 transition-transform overflow-y-auto">
+        <div class="p-4">
+            <h3 class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Course Content</h3>
+            <nav class="space-y-1">
+                <a href="index.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-home w-5 text-center"></i><span>Home</span></a>
+                <a href="pages/internet-vs-web.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-globe w-5 text-center"></i><span>Internet vs Web</span></a>
+                <a href="pages/web-architecture.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-sitemap w-5 text-center"></i><span>Web Architecture</span></a>
+                <a href="pages/protocols-apis.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-exchange-alt w-5 text-center"></i><span>Protocols & APIs</span></a>
+                <a href="pages/databases.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-database w-5 text-center"></i><span>Databases</span></a>
+                <a href="pages/web-roles.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-users w-5 text-center"></i><span>Web Roles</span></a>
+                <a href="pages/creation-methods.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-paint-brush w-5 text-center"></i><span>Creation Methods</span></a>
+                <a href="pages/dev-environment.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-laptop-code w-5 text-center"></i><span>Dev Environment</span></a>
+            </nav>
+            <hr class="my-4">
+            <h3 class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Practice</h3>
+            <nav class="space-y-1">
+                <a href="pages/quizzes.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-question-circle w-5 text-center"></i><span>Quizzes</span></a>
+                <a href="pages/games.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-gamepad w-5 text-center"></i><span>Games</span></a>
+            </nav>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="md:ml-64 pt-16 min-h-screen">
+        <!-- Hero -->
+        <section class="bg-gradient-to-br from-blue-600 to-indigo-700 text-white">
+            <div class="container mx-auto px-4 py-20 md:py-28">
+                <div class="max-w-3xl animate-fade-in">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">Master Web Development From Zero</h1>
+                    <p class="text-xl text-blue-100 mb-8 leading-relaxed">Learn the fundamentals of the web — from how the Internet works to building your first website. No prior experience needed. Start your journey today.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#lessons" class="px-6 py-3 bg-white text-indigo-700 font-semibold rounded-lg hover:bg-gray-100 transition shadow-lg"><i class="fas fa-book-open mr-2"></i>Start Learning</a>
+                        <a href="pages/games.html" class="px-6 py-3 bg-indigo-500 text-white font-semibold rounded-lg hover:bg-indigo-400 transition shadow-lg"><i class="fas fa-gamepad mr-2"></i>Play Games</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="py-12 bg-white shadow-sm">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-6"><div class="text-3xl font-bold text-indigo-600">7</div><div class="text-gray-600 mt-1 font-medium">Lessons</div></div>
+                    <div class="p-6"><div class="text-3xl font-bold text-indigo-600">10</div><div class="text-gray-600 mt-1 font-medium">Quiz Questions</div></div>
+                    <div class="p-6"><div class="text-3xl font-bold text-indigo-600">2</div><div class="text-gray-600 mt-1 font-medium">Games</div></div>
+                    <div class="p-6"><div class="text-3xl font-bold text-indigo-600">15</div><div class="text-gray-600 mt-1 font-medium">Flashcards</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lessons Grid -->
+        <section id="lessons" class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Course Modules</h2>
+                <p class="text-gray-500 text-center mb-10 max-w-xl mx-auto">Seven lessons covering everything you need to understand the web from the ground up.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="pages/internet-vs-web.html" class="lesson-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="p-6"><div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4"><i class="fas fa-globe text-indigo-600 text-xl"></i></div><h3 class="font-bold text-lg text-gray-800 mb-2">1. Internet vs The Web</h3><p class="text-gray-600 text-sm mb-4 leading-relaxed">Understand the fundamental difference between the Internet infrastructure and the World Wide Web.</p><span class="text-indigo-600 font-medium text-sm">Start Lesson <i class="fas fa-arrow-right ml-1"></i></span></div>
+                    </a>
+                    <a href="pages/web-architecture.html" class="lesson-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="p-6"><div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4"><i class="fas fa-sitemap text-indigo-600 text-xl"></i></div><h3 class="font-bold text-lg text-gray-800 mb-2">2. Web Architecture</h3><p class="text-gray-600 text-sm mb-4 leading-relaxed">Explore how clients and servers communicate to deliver web content across the globe.</p><span class="text-indigo-600 font-medium text-sm">Start Lesson <i class="fas fa-arrow-right ml-1"></i></span></div>
+                    </a>
+                    <a href="pages/protocols-apis.html" class="lesson-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="p-6"><div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4"><i class="fas fa-exchange-alt text-indigo-600 text-xl"></i></div><h3 class="font-bold text-lg text-gray-800 mb-2">3. Protocols & APIs</h3><p class="text-gray-600 text-sm mb-4 leading-relaxed">Learn about HTTP methods, what APIs are, and how REST architecture works.</p><span class="text-indigo-600 font-medium text-sm">Start Lesson <i class="fas fa-arrow-right ml-1"></i></span></div>
+                    </a>
+                    <a href="pages/databases.html" class="lesson-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="p-6"><div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4"><i class="fas fa-database text-indigo-600 text-xl"></i></div><h3 class="font-bold text-lg text-gray-800 mb-2">4. Databases & DBMS</h3><p class="text-gray-600 text-sm mb-4 leading-relaxed">Understand SQL vs NoSQL, relational databases, and how data is stored and managed.</p><span class="text-indigo-600 font-medium text-sm">Start Lesson <i class="fas fa-arrow-right ml-1"></i></span></div>
+                    </a>
+                    <a href="pages/web-roles.html" class="lesson-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="p-6"><div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4"><i class="fas fa-users text-indigo-600 text-xl"></i></div><h3 class="font-bold text-lg text-gray-800 mb-2">5. Web Development Roles</h3><p class="text-gray-600 text-sm mb-4 leading-relaxed">Discover the differences between front-end, back-end, and full stack development.</p><span class="text-indigo-600 font-medium text-sm">Start Lesson <i class="fas fa-arrow-right ml-1"></i></span></div>
+                    </a>
+                    <a href="pages/creation-methods.html" class="lesson-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="p-6"><div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4"><i class="fas fa-paint-brush text-indigo-600 text-xl"></i></div><h3 class="font-bold text-lg text-gray-800 mb-2">6. Website Creation Methods</h3><p class="text-gray-600 text-sm mb-4 leading-relaxed">Compare CMS platforms vs hard coding from scratch to build websites.</p><span class="text-indigo-600 font-medium text-sm">Start Lesson <i class="fas fa-arrow-right ml-1"></i></span></div>
+                    </a>
+                    <a href="pages/dev-environment.html" class="lesson-card bg-white rounded-xl shadow-md overflow-hidden md:col-span-2 lg:col-span-1 lg:mx-auto">
+                        <div class="p-6"><div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4"><i class="fas fa-laptop-code text-indigo-600 text-xl"></i></div><h3 class="font-bold text-lg text-gray-800 mb-2">7. Dev Environment & Organization</h3><p class="text-gray-600 text-sm mb-4 leading-relaxed">Set up your browser, code editor, version control, and organize your project files.</p><span class="text-indigo-600 font-medium text-sm">Start Lesson <i class="fas fa-arrow-right ml-1"></i></span></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-2 text-center">Why WebDev 101?</h2>
+                <p class="text-gray-500 text-center mb-10 max-w-xl mx-auto">Built for beginners. Designed for clarity. Free to use.</p>
+                <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <div class="text-center p-6"><div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-graduation-cap text-indigo-600 text-2xl"></i></div><h3 class="font-bold text-gray-800 mb-2">Beginner Friendly</h3><p class="text-gray-600 text-sm">No prior knowledge needed. Start from absolute basics and build up step by step.</p></div>
+                    <div class="text-center p-6"><div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-gamepad text-indigo-600 text-2xl"></i></div><h3 class="font-bold text-gray-800 mb-2">Learn by Playing</h3><p class="text-gray-600 text-sm">Interactive quizzes and matching games make learning fun and help you remember.</p></div>
+                    <div class="text-center p-6"><div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-code text-indigo-600 text-2xl"></i></div><h3 class="font-bold text-gray-800 mb-2">Practical Knowledge</h3><p class="text-gray-600 text-sm">All content is based on real web development concepts used by professionals daily.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-16 bg-gradient-to-br from-indigo-600 to-blue-700 text-white text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-4">Ready to Start?</h2>
+                <p class="text-blue-100 mb-8 max-w-lg mx-auto">Begin your journey into web development right now. It's free and you can learn at your own pace.</p>
+                <a href="#lessons" class="px-8 py-3 bg-white text-indigo-700 font-semibold rounded-lg hover:bg-gray-100 transition shadow-lg inline-block"><i class="fas fa-arrow-right mr-2"></i>Explore Lessons</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-gray-300 py-8">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                        <i class="fas fa-code text-indigo-400 text-xl"></i>
+                        <span class="font-bold text-lg">WebDev 101</span>
+                    </div>
+                    <div class="flex space-x-6 text-sm">
+                        <a href="pages/quizzes.html" class="hover:text-white transition">Quizzes</a>
+                        <a href="pages/games.html" class="hover:text-white transition">Games</a>
+                    </div>
+                    <p class="text-sm text-gray-500 mt-4 md:mt-0">Built with HTML, Tailwind CSS & Font Awesome</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

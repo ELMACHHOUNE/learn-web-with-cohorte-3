@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzes - WebDev 101</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <button id="menu-btn" class="md:hidden mr-3 text-gray-600 hover:text-gray-900 focus:outline-none" aria-label="Toggle menu"><i class="fas fa-bars text-xl"></i></button>
+                    <a href="../index.html" class="flex items-center space-x-2"><i class="fas fa-code text-2xl text-indigo-600"></i><span class="font-bold text-xl text-gray-800">WebDev 101</span></a>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="quizzes.html" class="text-indigo-600 font-medium"><i class="fas fa-question-circle mr-1"></i>Quizzes</a>
+                    <a href="games.html" class="text-gray-600 hover:text-indigo-600 transition font-medium"><i class="fas fa-gamepad mr-1"></i>Games</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="sidebar-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden md:hidden"></div>
+
+    <aside id="sidebar" class="fixed left-0 top-16 h-full w-64 bg-white shadow-lg z-40 transform -translate-x-full md:translate-x-0 transition-transform overflow-y-auto">
+        <div class="p-4">
+            <h3 class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Course Content</h3>
+            <nav class="space-y-1">
+                <a href="../index.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-home w-5 text-center"></i><span>Home</span></a>
+                <a href="internet-vs-web.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-globe w-5 text-center"></i><span>Internet vs Web</span></a>
+                <a href="web-architecture.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-sitemap w-5 text-center"></i><span>Web Architecture</span></a>
+                <a href="protocols-apis.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-exchange-alt w-5 text-center"></i><span>Protocols & APIs</span></a>
+                <a href="databases.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-database w-5 text-center"></i><span>Databases</span></a>
+                <a href="web-roles.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-users w-5 text-center"></i><span>Web Roles</span></a>
+                <a href="creation-methods.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-paint-brush w-5 text-center"></i><span>Creation Methods</span></a>
+                <a href="dev-environment.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-laptop-code w-5 text-center"></i><span>Dev Environment</span></a>
+            </nav>
+            <hr class="my-4">
+            <h3 class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Practice</h3>
+            <nav class="space-y-1">
+                <a href="quizzes.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-question-circle w-5 text-center"></i><span>Quizzes</span></a>
+                <a href="games.html" class="sidebar-link flex items-center space-x-2 px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100"><i class="fas fa-gamepad w-5 text-center"></i><span>Games</span></a>
+            </nav>
+        </div>
+    </aside>
+
+    <div class="md:ml-64 pt-16 min-h-screen">
+        <section class="py-12 px-4">
+            <div class="container mx-auto max-w-3xl">
+                <div class="flex items-center space-x-3 mb-2">
+                    <i class="fas fa-question-circle text-3xl text-indigo-600"></i>
+                    <h1 class="text-3xl font-bold text-gray-800">Comprehensive Quiz</h1>
+                </div>
+                <p class="text-gray-500 mb-8">Test your knowledge across all 7 lessons. 10 questions covering everything you've learned.</p>
+
+                <!-- Quiz Content -->
+                <div id="quiz-content" class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                    <!-- Progress -->
+                    <div class="mb-6">
+                        <div class="flex justify-between text-sm text-gray-600 mb-2">
+                            <span id="progress-text">Question 1 of 10</span>
+                            <span id="score-text">Score: 0/10</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div id="progress-bar" class="bg-indigo-600 h-2.5 rounded-full transition-all duration-300" style="width:10%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Question -->
+                    <h2 id="question-text" class="text-xl font-semibold text-gray-800 mb-6"></h2>
+
+                    <!-- Options -->
+                    <div id="options-container" class="space-y-3"></div>
+
+                    <!-- Feedback -->
+                    <div id="feedback" class="hidden"></div>
+
+                    <!-- Next Button -->
+                    <button id="next-btn" onclick="nextQuestion()" class="hidden mt-6 px-6 py-3 bg-indigo-600 text-white font-medium rounded-lg hover:bg-indigo-700 transition">Next Question <i class="fas fa-arrow-right ml-2"></i></button>
+                </div>
+
+                <!-- Results -->
+                <div id="results" class="hidden bg-white rounded-xl shadow-md p-8"></div>
+            </div>
+        </section>
+
+        <footer class="bg-gray-800 text-gray-300 py-6 mt-12">
+            <div class="container mx-auto px-4 text-center">
+                <p class="text-sm text-gray-500">Built with HTML, Tailwind CSS & Font Awesome</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/quiz.js"></script>
+</body>
+</html>
